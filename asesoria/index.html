@@ -4,123 +4,259 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Asesoría Personalizada 1:1 — Johanna Brizuela</title>
-<meta name="description" content="Una sesión 1:1 de 1 hora y media con Johanna Brizuela para trabajar tu marca: diagnóstico, objetivos, estrategia de contenido y tu plan de acción personalizado.">
+<meta name="description" content="Sesión 1:1 de 1 hora y media por Zoom con Johanna Brizuela: un espacio para contarle todo lo que necesitas para tu marca, con un análisis breve de tu Instagram.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
 <style>
-  :root{ --vino:#800020; --crema:#FFFFFF; --blanco:#FFFFFF; }
-  *{ margin:0; padding:0; box-sizing:border-box; }
-  body{ font-family:'Montserrat',sans-serif; color:#141414; background:linear-gradient(180deg,#96002a 0%,#800020 34%,#67001b 100%); text-align:center; }
-  section{ padding:72px 22px; background:var(--blanco); }
-  .vino{ background:var(--vino); color:var(--blanco); }
-  .contenedor{ max-width:860px; margin:0 auto; }
-  h1,h2,h3{ font-family:'DM Serif Display',serif; }
-  h1{ font-size:2.6rem; font-weight:800; line-height:1.15; margin:18px 0 14px; }
-  h2{ font-size:2.1rem; font-weight:800; margin-bottom:20px; line-height:1.2; }
-  p{ font-size:1.06rem; line-height:1.65; margin-bottom:16px; }
-  .pequeno{ font-size:.92rem; opacity:.85; }
-  img.logo-johanna{ width:300px; max-width:78%; }
-  .btn{ display:inline-block; font-family:'Montserrat',sans-serif; font-weight:700; letter-spacing:.06em;
-        padding:17px 38px; border-radius:50px; text-decoration:none; font-size:1.02rem; margin-top:14px; }
-  .btn-crema{ background:var(--crema); color:var(--vino); }
-  .btn-vino{ background:var(--vino); color:var(--blanco); }
-  .frase{ font-family:'DM Serif Display',serif; font-size:1.7rem; font-weight:700; line-height:1.35; }
-  .bloques{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:30px; }
-  .bloque{ border:1.5px solid var(--vino); border-radius:14px; padding:26px 18px; background:var(--blanco); box-shadow:0 10px 24px rgba(40,0,10,.35); }
-  .bloque .num{ font-family:'DM Serif Display',serif; font-size:1rem; letter-spacing:.25em; opacity:.65; }
-  .bloque h3{ font-size:1.28rem; font-weight:800; margin:8px 0 8px; }
-  .bloque p{ font-size:.95rem; margin:0; color:#555; }
-  .incluye{ list-style:none; max-width:560px; margin:24px auto 0; }
-  .incluye li{ font-size:1.05rem; padding:11px 6px; border-bottom:1px solid rgba(255,255,255,.25); }
-  .incluye li:last-child{ border-bottom:none; }
-  .tarjeta{ background:var(--blanco); color:#141414; border-radius:14px; box-shadow:0 10px 24px rgba(40,0,10,.35); padding:34px 24px; max-width:420px; margin:32px auto 0; }
-  .tarjeta .tipo{ font-family:'DM Serif Display',serif; letter-spacing:.2em; font-weight:700; font-size:1rem; }
-  .tarjeta .precio{ font-family:'DM Serif Display',serif; font-size:3rem; font-weight:900; margin:10px 0 2px; color:var(--vino); }
-  .cierre-frase{ font-family:'DM Serif Display',serif; font-style:italic; font-size:1.5rem; margin:16px 0 6px; }
-  a.wa{ color:var(--crema); font-weight:600; }
-  @media (max-width:560px){ h1{ font-size:2rem; } h2{ font-size:1.7rem; } .frase{ font-size:1.4rem; } section{ padding:56px 18px; } }
+  :root{
+    --vino:#800020;
+    --vino-osc:#5c0016;
+    --blanco:#ffffff;
+    --crema:#FDF8EC;
+    --mantequilla:#F3E5AB;
+    --negro:#161013;
+    --gris:#4c4145;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{overflow-x:hidden}
+  body{font-family:'Montserrat',Arial,sans-serif;color:var(--negro);background:#38000d;-webkit-font-smoothing:antialiased;text-align:center}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  section{padding:70px 0}
+  .vino{background:linear-gradient(180deg,#800020 0%,#5c0016 42%,#4A0010 74%,#38000d 100%);color:var(--blanco)}
+  .claro{background:var(--blanco);color:var(--negro)}
+  .crema{background:var(--crema);color:var(--negro)}
+  .logo-w{width:320px;max-width:88%;height:auto;display:block;margin:0 auto}
+  .logo-v{width:300px;max-width:84%;height:auto;display:block;margin:0 auto}
+  .kicker{font-size:12.5px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;margin-bottom:20px}
+  .vino .kicker{color:var(--blanco)}
+  .claro .kicker,.crema .kicker{color:var(--vino)}
+  h1{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(44px,11.5vw,88px);line-height:1.04;letter-spacing:.01em;text-transform:uppercase}
+  h2{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(32px,7.4vw,52px);line-height:1.1;text-transform:uppercase}
+  .vino h2{color:var(--blanco)}
+  .claro h2,.crema h2{color:var(--vino)}
+  .it{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0}
+  h2 .it{display:block;margin-top:8px;font-size:.62em;line-height:1.25}
+  .vino h2 .it{color:var(--blanco)}
+  .claro h2 .it,.crema h2 .it{color:var(--vino)}
+  .submarca{font-size:15px;font-weight:700;letter-spacing:.5em;text-transform:uppercase;color:var(--blanco);margin-top:18px}
+  .frase{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:clamp(21px,5.2vw,27px);line-height:1.4;max-width:640px;margin:26px auto 0}
+  .lead{font-size:17px;line-height:1.75;max-width:640px;margin:22px auto 0}
+  .claro .lead,.crema .lead{color:var(--gris)}
+  .line{width:74px;height:2px;background:var(--blanco);margin:28px auto 0}
+  .claro .line,.crema .line{background:var(--vino)}
+  .foto-marco{width:min(340px,84vw);aspect-ratio:4/5;margin:30px auto 0;border-radius:170px 170px 20px 20px;overflow:hidden;border:4px solid rgba(255,255,255,.9);box-shadow:0 22px 44px rgba(0,0,0,.35)}
+  .foto{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+  .btn{display:inline-block;margin-top:32px;padding:20px 56px;border-radius:999px;font-weight:800;font-size:18px;letter-spacing:.02em;text-decoration:none;color:var(--vino-osc);background:linear-gradient(180deg,#fbf1cf 0%,var(--mantequilla) 55%,#ecd98f 100%);border:1px solid rgba(255,255,255,.65);box-shadow:0 18px 38px rgba(0,0,0,.38),0 0 0 6px rgba(243,229,171,.13),0 0 34px rgba(243,229,171,.45),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .25s,box-shadow .25s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 22px 44px rgba(0,0,0,.42),0 0 0 6px rgba(243,229,171,.17),0 0 46px rgba(243,229,171,.55),inset 0 1px 0 rgba(255,255,255,.9)}
+  .btn.vino{background:var(--vino);color:var(--blanco)}
+  .micro{margin-top:15px;font-size:13.5px;letter-spacing:.05em;opacity:.85}
+  .destacada{max-width:640px;margin:34px auto 0;border-radius:16px;padding:26px 24px;text-align:left}
+  .claro .destacada,.crema .destacada{background:var(--crema);border:1.5px solid var(--vino)}
+  .vino .destacada{background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.55)}
+  .destacada .dt{font-size:12px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;margin-bottom:10px}
+  .claro .destacada .dt,.crema .destacada .dt{color:var(--vino)}
+  .vino .destacada .dt{color:var(--blanco)}
+  .destacada p{font-size:15.5px;line-height:1.7}
+  .claro .destacada p,.crema .destacada p{color:var(--gris)}
+  .checks{list-style:none;max-width:620px;margin:34px auto 0;text-align:left}
+  .checks li{padding:18px 4px;border-bottom:1px dashed rgba(255,255,255,.3)}
+  .claro .checks li,.crema .checks li{border-bottom:1px dashed rgba(128,0,32,.25)}
+  .checks li:last-child{border-bottom:none}
+  .checks li strong{display:block;font-size:17.5px;margin-bottom:5px}
+  .checks li span{font-size:15px;line-height:1.65;opacity:.92}
+  .claro .checks li span,.crema .checks li span{color:var(--gris)}
+  .semanas{display:grid;gap:18px;max-width:680px;margin:38px auto 0}
+  .semana{border-radius:18px;padding:30px 26px;text-align:left;box-shadow:0 12px 28px rgba(60,0,16,.10)}
+  .semana.s-crema{background:var(--crema);color:var(--negro)}
+  .semana.s-vino{background:linear-gradient(165deg,#6d0019 0%,#4A0010 100%);color:var(--blanco)}
+  .semana .sk{font-size:11.5px;font-weight:800;letter-spacing:.28em;text-transform:uppercase}
+  .s-crema .sk{color:var(--vino)}
+  .s-vino .sk{color:var(--blanco)}
+  .semana h3{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(25px,6vw,32px);text-transform:uppercase;line-height:1.12;margin:10px 0 4px}
+  .s-crema h3{color:var(--vino)}
+  .semana .ssub{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:17.5px}
+  .s-crema .ssub{color:var(--vino)}
+  .s-vino .ssub{color:var(--blanco)}
+  .semana p{font-size:15px;line-height:1.7;margin-top:12px}
+  .s-crema p{color:var(--gris)}
+  .salescon{margin-top:18px;border-radius:12px;padding:15px 17px;font-size:14.5px;line-height:1.6}
+  .s-crema .salescon{background:var(--vino);color:#fff}
+  .s-vino .salescon{background:var(--negro);color:#fff}
+  .salescon b{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;margin-bottom:4px}
+  .recibes{list-style:none;max-width:620px;margin:34px auto 0;text-align:left}
+  .recibes li{padding:16px 4px;border-bottom:1px dashed rgba(255,255,255,.25)}
+  .recibes li:last-child{border-bottom:none}
+  .recibes li strong{display:block;font-size:17.5px;color:#fff}
+  .recibes li span{font-size:15px;line-height:1.65;color:rgba(255,255,255,.85)}
+  .carrusel{position:relative;max-width:600px;margin:36px auto 0}
+  .carrusel-viewport{overflow:hidden;border-radius:16px}
+  .carrusel-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:6px 2px 10px}
+  .carrusel-track::-webkit-scrollbar{display:none}
+  .carrusel-slide{flex:0 0 88%;scroll-snap-align:center;margin-right:14px;background:#fff;border-radius:16px;padding:16px 16px 20px;box-shadow:0 14px 30px rgba(60,0,16,.14);text-align:left}
+  .carrusel-slide:last-child{margin-right:0}
+  .carrusel-slide img{width:100%;height:auto;display:block;border-radius:12px}
+  .carrusel-slide figcaption{margin-top:12px;font-size:14.5px;line-height:1.6;color:var(--gris)}
+  .carrusel-slide figcaption strong{color:var(--vino);display:block;font-size:16px}
+  .carrusel-slide.en-camino{background:var(--negro);border:1.5px solid var(--negro);display:flex;flex-direction:column;justify-content:center}
+  .carrusel-slide.en-camino .dt{font-size:12px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--blanco);margin-bottom:10px}
+  .carrusel-slide.en-camino p{font-size:16px;line-height:1.7;color:rgba(255,255,255,.88)}
+  .carrusel-btn{position:absolute;top:36%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1.5px solid var(--vino);background:#fff;color:var(--vino);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 8px 20px rgba(60,0,16,.22);display:flex;align-items:center;justify-content:center;z-index:2;padding:0}
+  .carrusel-btn.prev{left:-8px}
+  .carrusel-btn.next{right:-8px}
+  .carrusel-btn:disabled{opacity:.3;cursor:default}
+  .carrusel-dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+  .carrusel-dots button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(128,0,32,.25);cursor:pointer;padding:0;transition:background .25s,transform .25s}
+  .carrusel-dots button.activo{background:var(--vino);transform:scale(1.3)}
+  @media (min-width:700px){.carrusel-slide{flex-basis:74%}}
+  @media (max-width:560px){.carrusel-btn{display:none}}
+  .precio{font-family:'Anton',sans-serif;font-size:clamp(64px,17vw,104px);line-height:1;color:#fff;margin-top:8px}
+  .firma{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:clamp(22px,5.6vw,29px);color:var(--mantequilla);margin-top:30px;line-height:1.35}
+  .anim .reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+  .anim .reveal.visible{opacity:1;transform:none}
+  .marquee{background:var(--negro);color:var(--blanco);overflow:hidden;padding:15px 0;border-top:1.5px solid rgba(255,255,255,.16);border-bottom:1.5px solid rgba(255,255,255,.16)}
+  .marquee-track{display:flex;width:max-content;animation:marquee 32s linear infinite}
+  .marquee-track span{font-family:'Anton',sans-serif;font-size:19px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;padding:0 16px;align-self:center}
+  .marquee-track span.it{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;text-transform:none;font-size:21px;letter-spacing:0}
+  .marquee-track .sep{font-family:'Montserrat',sans-serif;font-size:12px;opacity:.5;padding:0}
+  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){.marquee-track{animation:none}}
+  .barra-fija{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(74,0,16,.97),rgba(46,0,10,.98));border-top:1px solid rgba(255,255,255,.28);box-shadow:0 -10px 30px rgba(0,0,0,.35)}
+  .barra-fija .bt{color:#fff;font-size:13.5px;font-weight:700;line-height:1.35;text-align:left}
+  .barra-fija .bt small{display:block;color:var(--blanco);font-weight:700;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px}
+  .btn-barra{margin-top:0;padding:15px 32px;font-size:16.5px;white-space:nowrap}
+  body>section:last-of-type{padding-bottom:150px}
+  @media (min-width:820px){.barra-fija{left:50%;right:auto;transform:translateX(-50%);bottom:20px;border-radius:999px;padding:10px 12px 10px 26px;border:1px solid rgba(255,255,255,.28)}}
+
+  .foto-ancha{width:100%;max-width:680px;height:auto;display:block;margin:34px auto 0;border-radius:20px;box-shadow:0 18px 38px rgba(0,0,0,.30)}
+  .claro .foto-ancha,.crema .foto-ancha{border:4px solid var(--vino)}
+  .logo-evento{width:430px;max-width:88%;height:auto;display:block;margin:20px auto 6px}
+  .presenta{font-size:13px;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--blanco);margin-top:26px}
+  .fecha-line{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:clamp(19px,4.8vw,24px);line-height:1.45;max-width:600px;margin:22px auto 0}
+  .hubcard{display:block;text-decoration:none;background:var(--crema);border:1.5px solid rgba(128,0,32,.28);border-radius:18px;padding:28px 26px;margin:0 auto 18px;max-width:660px;text-align:left;box-shadow:0 12px 28px rgba(60,0,16,.12);transition:transform .25s}
+  .hubcard:hover{transform:translateY(-3px)}
+  .hubcard h3{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(23px,5.6vw,30px);text-transform:uppercase;line-height:1.15;color:var(--vino)}
+  .hubcard p{font-size:15px;line-height:1.7;color:var(--gris);margin-top:10px}
+  .ptag{display:inline-block;margin-top:14px;font-size:13px;font-weight:800;color:var(--vino);border:1.5px solid var(--vino);padding:6px 16px;border-radius:999px}
+  .hubcard.vino-card{background:linear-gradient(165deg,#6d0019 0%,#4A0010 100%);border-color:rgba(255,255,255,.35)}
+  .hubcard.vino-card h3{color:#fff}
+  .hubcard.vino-card p{color:rgba(255,255,255,.88)}
+  .hubcard.vino-card .ptag{color:#fff;border-color:#fff}
+  .metricas{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin:36px auto 0;max-width:680px}
+  .metricas .m b{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(46px,10vw,64px);line-height:1;color:#fff}
+  .metricas .m span{display:block;margin-top:8px;font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+  .precio small{font-size:.34em;letter-spacing:.04em}
+  .btn-sec{margin-top:16px}
+  .faq-list{max-width:640px;margin:34px auto 0;text-align:left}
+  .pie{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:34px;line-height:1.9}
+  .pie a{color:inherit;font-weight:700}
+  .musica-btn{position:fixed;left:0;right:0;bottom:0;width:100%;z-index:70;background:linear-gradient(180deg,rgba(74,0,16,.97),rgba(46,0,10,.98));color:#fff;border:none;border-top:1px solid rgba(255,255,255,.28);padding:17px 12px calc(17px + env(safe-area-inset-bottom));font-family:'Anton',sans-serif;font-size:19px;letter-spacing:.06em;cursor:pointer;box-shadow:0 -10px 30px rgba(0,0,0,.35);animation:pulsoMusica 2.2s ease-in-out infinite}
+  @keyframes pulsoMusica{0%,100%{filter:brightness(1)}50%{filter:brightness(1.3)}}
 </style>
 </head>
 <body>
 
-<!-- HERO -->
-<section class="vino">
-  <div class="contenedor">
-    <img class="logo-johanna" src="img/logo-johanna-blanco.png" alt="Johanna Brizuela">
-    <h1>Asesoría Personalizada 1:1</h1>
-    <p>Una sesión de <strong>1 hora y media</strong> conmigo, por Zoom, para trabajar tu marca con dirección, estrategia y un plan hecho a tu medida.</p>
-    <a class="btn btn-crema" href="https://buy.stripe.com/9B69AS9o40L43AxbQxeME1Q">QUIERO MI ASESORÍA — $150</a>
-    <p class="pequeno" style="margin-top:12px;">Al pagar, te escribo por WhatsApp para agendar tu sesión.</p>
+<header class="vino" style="padding:52px 0 70px">
+  <div class="wrap">
+    <img class="logo-w reveal" src="img/logo-johanna-blanco.png" alt="Johanna Brizuela">
+    <p class="kicker reveal" style="margin-top:34px">Asesoría personalizada 1:1</p>
+    <h1 class="reveal">Asesoría<br>Personalizada <span class="it" style="font-size:.55em">uno a uno conmigo</span></h1>
+    <p class="frase reveal">«Un espacio para que me cuentes todo lo que necesitas para tu marca, sin filtros, y lo miremos juntas.»</p>
+    <p class="lead reveal">Una sesión de <strong>1 hora y media</strong> conmigo, por Zoom, para poner sobre la mesa todo lo que traes en la cabeza sobre tu marca y recibir mi mirada y mi experiencia sobre tu situación.</p>
+    <a class="btn reveal" href="https://buy.stripe.com/9B69AS9o40L43AxbQxeME1Q">Quiero mi asesoría — $150</a>
+    <p class="micro reveal">Al pagar, te escribo por WhatsApp para agendar tu sesión.</p>
+  </div>
+</header>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Asesoría personalizada 1:1</span><span class="sep">•</span><span class="it">No necesitas más seguidores, necesitas dirección</span><span class="sep">•</span><span>1 hora y media · Tú y yo</span><span class="sep">•</span><span>Tu marca, mirada con mis ojos</span><span class="sep">•</span><span>Asesoría personalizada 1:1</span><span class="sep">•</span><span class="it">No necesitas más seguidores, necesitas dirección</span><span class="sep">•</span><span>1 hora y media · Tú y yo</span><span class="sep">•</span><span>Tu marca, mirada con mis ojos</span><span class="sep">•</span></div></div>
+<section class="claro">
+  <div class="wrap">
+    <p class="frase reveal" style="color:var(--vino)">«No necesitas más seguidores.<br>Necesitas dirección.»</p>
+    <p class="lead reveal">Si estás publicando sin saber qué decir ni hacia dónde va tu marca, esta asesoría es tu punto de partida: un espacio para contármelo todo —tu marca, tu negocio, tu idea o ese tema que te da vueltas en la cabeza— y mirarlo juntas con calma y con dirección.</p>
   </div>
 </section>
-
-<!-- LA FRASE -->
-<section>
-  <div class="contenedor">
-    <p class="frase">«No necesitas más seguidores.<br>Necesitas dirección.»</p>
-    <p style="margin-top:22px;">Si estás publicando sin estrategia, sin saber qué decir ni hacia dónde va tu marca, esta asesoría es tu punto de partida: salimos con claridad, enfoque y los pasos exactos que vas a seguir.</p>
-  </div>
-</section>
-
-<!-- LOS 4 PASOS -->
 <section class="vino">
-  <div class="contenedor">
-    <h2>¿Qué sucede en tu asesoría?</h2>
-    <div class="bloques">
-      <div class="bloque" style="border-color:var(--crema);">
-        <div class="num">PASO 1</div>
-        <h3>Diagnóstico de tu marca</h3>
-        <p>Analizamos tu marca: dónde estás hoy, qué está funcionando y qué te está frenando.</p>
-      </div>
-      <div class="bloque" style="border-color:var(--crema);">
-        <div class="num">PASO 2</div>
-        <h3>Definición de objetivos</h3>
-        <p>Definimos hacia dónde quieres llegar y qué quieres lograr con tu marca.</p>
-      </div>
-      <div class="bloque" style="border-color:var(--crema);">
-        <div class="num">PASO 3</div>
-        <h3>Estrategia de contenido</h3>
-        <p>Creamos tu estrategia de contenido: qué publicar y cómo decirlo para conectar.</p>
-      </div>
-      <div class="bloque" style="border-color:var(--crema);">
-        <div class="num">PASO 4</div>
-        <h3>Plan de acción personalizado</h3>
-        <p>Te llevas un plan de acción personalizado, paso a paso, listo para ejecutar.</p>
-      </div>
+  <div class="wrap">
+    <p class="kicker reveal">Paso a paso</p>
+    <h2 class="reveal">¿Qué sucede en tu asesoría? <span class="it">así trabajamos tus 90 minutos</span></h2>
+    <div class="semanas">
+      <article class="semana s-crema reveal">
+        <p class="sk">Paso 1</p>
+        <h3>Me cuentas todo</h3>
+        <p class="ssub">tu marca, tu negocio, tu idea</p>
+        <p>Traes tu marca, tu negocio, tu idea o ese tema que te da vueltas en la cabeza, y lo ponemos todo sobre la mesa. Este es tu espacio para hablar sin filtros: yo te escucho completo antes de opinar.</p>
+        <div class="salescon"><b>Sales con</b>Todo lo que necesitas, dicho y ordenado frente a ti.</div>
+      </article>
+      <article class="semana s-vino reveal">
+        <p class="sk">Paso 2</p>
+        <h3>Tu situación, con mi mirada</h3>
+        <p class="ssub">mis ojos y mi experiencia sobre lo tuyo</p>
+        <p>Miramos tu situación con mis ojos y mi experiencia: dónde estás hoy, qué está funcionando y qué te está frenando. Recibes mi lectura honesta de tu momento, sin rodeos.</p>
+        <div class="salescon"><b>Sales con</b>Claridad sobre dónde estás y qué merece tu atención primero.</div>
+      </article>
+      <article class="semana s-crema reveal">
+        <p class="sk">Paso 3</p>
+        <h3>Análisis breve de tu Instagram</h3>
+        <p class="ssub">una mirada rápida a cómo te estás presentando</p>
+        <p>Revisamos brevemente tu Instagram: tu foto, tu bio y tus primeras publicaciones, para que veas cómo te está percibiendo la que llega nueva a tu perfil.</p>
+        <div class="salescon"><b>Sales con</b>Mi lectura de tu perfil, tal como lo ve tu audiencia hoy.</div>
+      </article>
+      <article class="semana s-vino reveal">
+        <p class="sk">Paso 4</p>
+        <h3>Tus preguntas, respondidas</h3>
+        <p class="ssub">todo lo que traigas en la cabeza</p>
+        <p>Cerramos con tus preguntas: dudas, decisiones y temas que necesitas mirar con alguien que ya pasó por ahí. Ninguna pregunta se queda sin respuesta.</p>
+        <div class="salescon"><b>Sales con</b>Todas tus preguntas respondidas y tu situación clara.</div>
+      </article>
+    </div>
+    <div class="destacada reveal">
+      <p class="dt">Lo que esta asesoría no incluye</p>
+      <p>Esta sesión es para escucharte y mirar tu situación con mi experiencia. No incluye plan de acción ni estrategia de contenido: eso lo trabajamos a fondo, paso a paso, en mi programa «De tu historia a tu producto».</p>
     </div>
   </div>
 </section>
-
-<!-- PARA QUIÉN + INCLUYE -->
-<section>
-  <div class="contenedor">
-    <h2>Esta asesoría es para ti si…</h2>
-    <p>Estás estancada con tu marca o tu contenido y necesitas dirección.<br>
-    Publicas sin una estrategia clara y sin ver resultados.<br>
-    Quieres construir una marca que conecte y cree comunidad, no solo seguidores.</p>
-  </div>
-</section>
-
-<section class="vino">
-  <div class="contenedor">
-    <h2>Tu asesoría incluye</h2>
-    <ul class="incluye">
-      <li>Sesión 1:1 conmigo de 1 hora y media por Zoom</li>
-      <li>Diagnóstico completo de tu marca</li>
-      <li>Definición de tus objetivos</li>
-      <li>Tu estrategia de contenido</li>
-      <li>Plan de acción personalizado, paso a paso</li>
+<section class="claro">
+  <div class="wrap">
+    <p class="kicker reveal">Para quién es</p>
+    <h2 class="reveal">Esta asesoría es para ti si… <span class="it">necesitas dirección, no más ruido</span></h2>
+    <ul class="checks reveal">
+      <li><strong>Estás estancada con tu marca o tu contenido</strong><span>y necesitas dirección.</span></li>
+      <li><strong>Publicas sin una estrategia clara</strong><span>y sin ver resultados.</span></li>
+      <li><strong>Quieres construir una marca que conecte</strong><span>y cree comunidad, no solo seguidores.</span></li>
     </ul>
-    <div class="tarjeta">
-      <div class="tipo">ASESORÍA 1:1</div>
-      <div class="precio">$150</div>
-      <p class="nota">Sesión única de 1 hora y media · Por Zoom</p>
-      <a class="btn btn-vino" href="https://buy.stripe.com/9B69AS9o40L43AxbQxeME1Q">AGENDAR MI ASESORÍA</a>
-    </div>
-    <p class="cierre-frase">¿Lista para dejar de adivinar y empezar a construir?</p>
-    <p class="pequeno">¿Dudas antes de agendar? Escríbeme por <a class="wa" href="https://wa.me/19046293118">WhatsApp</a>.</p>
   </div>
 </section>
+<section class="vino">
+  <div class="wrap">
+    <p class="kicker reveal">Tu asesoría incluye</p>
+    <h2 class="reveal">Esto es lo que recibes <span class="it">90 minutos, tú y yo</span></h2>
+    <ul class="recibes reveal">
+      <li><strong>Sesión 1:1 conmigo, por Zoom.</strong><span>1 hora y media, sin distracciones.</span></li>
+      <li><strong>Un espacio para contarme todo lo que necesitas.</strong><span>Tu marca, tu negocio, tu idea o ese tema que te da vueltas en la cabeza.</span></li>
+      <li><strong>Mi mirada y mi experiencia sobre tu situación.</strong><span>Qué está funcionando y qué te está frenando, dicho con honestidad.</span></li>
+      <li><strong>Análisis breve de tu Instagram.</strong><span>Tu foto, tu bio y tus primeras publicaciones.</span></li>
+      <li><strong>Todas tus preguntas respondidas.</strong><span>Sin prisa y sin dejar temas abiertos.</span></li>
+    </ul>
+    <p class="precio reveal">$150</p>
+    <p class="micro reveal">Sesión única de 1 hora y media · Por Zoom</p>
+    <a class="btn reveal" href="https://buy.stripe.com/9B69AS9o40L43AxbQxeME1Q">Agendar mi asesoría</a>
+    <p class="firma reveal">¿Lista para dejar de adivinar y empezar a construir?</p>
+    <p class="pie reveal">¿Dudas antes de agendar? Escríbeme por <a href="https://wa.me/19046293118">WhatsApp</a>.</p>
+  </div>
+</section>
+<div class="barra-fija">
+  <p class="bt"><small>Asesoría 1:1</small>$150 · 1 hora y media</p>
+  <a class="btn btn-barra" href="https://buy.stripe.com/9B69AS9o40L43AxbQxeME1Q">Agendar mi asesoría</a>
+</div>
 
+<script>
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  document.body.classList.add('anim');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>
